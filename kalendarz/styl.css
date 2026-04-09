@@ -1,0 +1,101 @@
+
+header {
+    background: #00043f;
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+header > a { 
+    color: rgb(255, 255, 255); 
+    text-decoration: none; 
+    border: 1px solid white; 
+    padding: 5px; 
+    border-radius: 5px;
+}
+    
+    
+
+.dni-tygodnia {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    background: #3fdf31;
+    padding: 10px 0;
+    font-weight: bold;
+    border-radius: 5px;
+    color: rgb(0, 0, 0);
+    border: black;
+
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    padding: 10px;
+    background-color: #00043f;
+}
+
+.dzien {
+    background: rgb(31, 31, 31);
+    box-shadow: 3px, rgb(70, 70, 70);
+    min-height: 80px;
+    padding: 5px;
+    cursor: pointer;
+    border-radius: 8px;
+    color: white;
+}
+
+.dzien.pusty {
+    background: rgb(31, 31, 31);
+    border: none;
+    cursor: default;
+}
+main > a{
+    border-radius: 5px;
+    background-color: black;
+    color: rgb(22, 22, 22);
+}
+
+.dzien p { 
+    font-size: 0.8em; 
+    color: rgb(255, 0, 0); 
+}
+footer{
+    background-color: #00043f;
+    margin: 0px;
+    height: auto;
+    width: auto;
+}
+
+#tlo {
+    display: none; 
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%; 
+    background: rgba(0,0,0,0.5); 
+    border-radius: 5px;
+}
+#popup { 
+    display: none; 
+    position: fixed; 
+    top: 50%; 
+    left: 50%; 
+    transform: translate(-50%, -50%);
+    background: white; 
+    padding: 20px; 
+    border: 2px solid #485491; 
+    border-radius: 5px;
+}
+#popup > input {
+    padding: 10px;
+    margin-bottom: 10px;
+}
+textarea { 
+    width: 100%; 
+    height: 50px; 
+}
